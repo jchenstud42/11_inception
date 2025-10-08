@@ -18,7 +18,7 @@ services:
       - mariadb
     env_file: .env
     volumes:
-      - wordpress:/var/www/wordpress
+      - wordpress:/var/www/html
     restart: on-failure
     networks:
       - inception
@@ -33,7 +33,7 @@ services:
     ports:
       - "443:443"
     volumes:
-      - wordpress:/var/www/wordpress
+      - wordpress:/var/www/html
     restart: on-failure
     networks:
       - inception
